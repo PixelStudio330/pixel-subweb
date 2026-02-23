@@ -1,6 +1,9 @@
 import Image from 'next/image';
+import Link from 'next/link';
 
 export default function Home() {
+  const mainSiteProjectsUrl = "https://pixel-studio-opal.vercel.app/projects";
+
   return (
     <div className="max-w-4xl mx-auto space-y-8 animate-in fade-in duration-500">
       <header className="border-b-2 border-ocean/10 pb-6">
@@ -13,9 +16,22 @@ export default function Home() {
         <div className="group space-y-4">
           <div className="relative aspect-video bg-white/50 rounded-2xl overflow-hidden border border-ocean/5 shadow-md group-hover:shadow-2xl transition-all">
             <Image src="/img/sugar.jpg" alt="Cafe Delivery" fill className="object-cover group-hover:scale-110 transition-all duration-700" />
-            <div className="absolute inset-0 bg-ocean/80 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-center items-center p-6">
-              <p className="text-lime-accent text-sm font-bold uppercase mb-2">Tech Stack</p>
-              <span className="text-white text-[10px] border border-white/20 px-2 py-1 rounded">Next.js + Tailwind</span>
+            
+            {/* HOVER OVERLAY */}
+            <div className="absolute inset-0 bg-ocean/90 opacity-0 group-hover:opacity-100 transition-all duration-300 flex flex-col justify-center items-center p-6 text-center">
+              <p className="text-lime-accent text-[10px] font-black uppercase tracking-widest mb-2">Tech Stack</p>
+              <div className="flex gap-2 mb-6">
+                <span className="text-white text-[10px] border border-white/20 px-2 py-1 rounded">Next.js</span>
+                <span className="text-white text-[10px] border border-white/20 px-2 py-1 rounded">Tailwind</span>
+              </div>
+              
+              <a 
+                href={mainSiteProjectsUrl} 
+                target="_blank" 
+                className="bg-lime-accent text-ocean px-5 py-2 rounded-full text-xs font-bold hover:scale-105 transition-transform"
+              >
+                VIEW MORE →
+              </a>
             </div>
           </div>
           <h3 className="text-xl font-bold">Candy Cloud Delivery</h3>
@@ -25,9 +41,22 @@ export default function Home() {
         <div className="group space-y-4">
           <div className="relative aspect-video bg-white/50 rounded-2xl overflow-hidden border border-ocean/5 shadow-md group-hover:shadow-2xl transition-all">
             <Image src="/img/pawsky.jpg" alt="Pet Shop" fill className="object-cover group-hover:scale-110 transition-all duration-700" />
-            <div className="absolute inset-0 bg-rose-taupe/90 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-center items-center p-6">
-              <p className="text-white text-sm font-bold uppercase mb-2">Tech Stack</p>
-              <span className="text-white text-[10px] border border-white/20 px-2 py-1 rounded">TypeScript + Framer</span>
+            
+            {/* HOVER OVERLAY */}
+            <div className="absolute inset-0 bg-rose-taupe/95 opacity-0 group-hover:opacity-100 transition-all duration-300 flex flex-col justify-center items-center p-6 text-center">
+              <p className="text-white text-[10px] font-black uppercase tracking-widest mb-2">Tech Stack</p>
+              <div className="flex gap-2 mb-6">
+                <span className="text-white text-[10px] border border-white/20 px-2 py-1 rounded">TypeScript</span>
+                <span className="text-white text-[10px] border border-white/20 px-2 py-1 rounded">Framer</span>
+              </div>
+
+              <a 
+                href={mainSiteProjectsUrl} 
+                target="_blank" 
+                className="bg-white text-rose-taupe px-5 py-2 rounded-full text-xs font-bold hover:scale-105 transition-transform shadow-lg"
+              >
+                VIEW MORE →
+              </a>
             </div>
           </div>
           <h3 className="text-xl font-bold">Pawsky-Wawsky Pet Shop</h3>
