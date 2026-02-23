@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  /* Your Marine Palette */
+  --color-ocean: #19485F;
+  --color-lime-accent: #D9E0A4;
+  --color-violet: #8C5383;
+  --color-rose-taupe: #8A6674;
+  --color-marine-bg: #BCCDC0;
+  
+  /* Adding a custom font for that "Artistic" feel */
+  --font-serif: "Fraunces", serif;
+}
+
+:root {
+  background: var(--color-marine-bg);
+  color: var(--color-ocean);
+}
+
+/* Optional: Add a subtle grain effect to match the Van Gogh vibe */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  opacity: 0.03;
+  pointer-events: none;
+  background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+}
